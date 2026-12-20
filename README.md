@@ -1,6 +1,6 @@
 # 提示词管理器 (Prompt Manager)
 
-> **License / 许可:** Original code authored by bennix: **GPL-3.0-only**.
+> **License / 许可:** Original code authored by bennix: **MITNC-1.0**.
 > Upstream and third-party material retain their original terms and notices.
 > See [LICENSE](LICENSE) and [LICENSING.md](LICENSING.md) for the current licensing scope.
 
@@ -85,7 +85,7 @@ promptManager/
 
 ## 📝 许可证
 
-MIT License - 可自由使用、修改和分发。
+[MITNC-1.0](LICENSE) · [Scope / 许可范围](LICENSING.md)
 
 ---
 
